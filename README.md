@@ -4,6 +4,7 @@
 ## EXECUTE: Expandable X(cross)-lingual Extension of CUTE
 
 This work is an extension of the [CUTE](https://github.com/Leukas/CUTE) benchmark for multiple languages.
+
 The languages we cover and have verified the translations of are:
 Amharic, Arabic, Chinese, English, German, Korean, Japanese, Russian, and Spanish
 
