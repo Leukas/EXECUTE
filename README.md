@@ -1,17 +1,16 @@
 <!-- README.md -->
 # EXECUTE 
 
-## EXECUTE: Expandable Xross-lingual Extension of CUTE
+## EXECUTE: Expandable X(cross)-lingual Extension of CUTE
 
-This repo is an extension of the [CUTE](https://github.com/Leukas/CUTE) benchmark for multiple languages.
+This work is an extension of the [CUTE](https://github.com/Leukas/CUTE) benchmark for multiple languages.
 The languages we cover and have verified the translations of are:
 Amharic, Arabic, Chinese, English, German, Korean, Japanese, Russian, and Spanish
 
 We also have unverified datasets for:
 Tamazight, Santali, and Xhosa
 
-It is easy to add a new dataset, just follow the steps in 
-
+It is easy to add a new dataset, just follow the steps in [Add a new dataset](#Add-a-new-dataset).
 
 ## Installation
 
@@ -58,7 +57,7 @@ f"model_outputs/score.{model}.{task}.txt"
 
 The outputs of our experiments can already be found there.
 
-## Adding a new dataset
+## Add a new dataset
 
 #### 1. Translate the TinyStories Dataset
 First you need a translated version of TinyStories. You can use our script to translate via Google Translate:
