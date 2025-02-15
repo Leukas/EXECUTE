@@ -8,36 +8,24 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 
 install_requires = [
-    "datasets==2.17.1",
-    "evaluate==0.4.1",
-    "sacremoses==0.1.1",
-    "sentence-splitter==1.4",
-    "tqdm==4.65.0",
-    "torch==2.2.0",
-    "transformers==4.40.0",
-    "bitsandbytes==0.43.1",
-    "psutil==5.9.8",
-    "tiktoken==0.6.0",
+    "datasets>=2.17.1",
+    "sacremoses>=0.1.1",
+    "sentence-splitter>=1.4",
+    "pycountry>=22.3.5",
+    "googletrans>=4.0.2",
+    "tqdm>=4.65.0",
+    "torch>=2.2.0",
+    "transformers>=4.40.0",
+    "bitsandbytes>=0.43.1",
+    "psutil>=5.9.8",
+    "tiktoken>=0.6.0",
 ]
 dependency_links = []
 
 
 class PostInstall(install):
-    # @staticmethod
-    # def post_install():
-    #     """Post installation `nltk` downloads."""
-    #     import nltk
-
-    #     nltk.download('punkt')
-    #     nltk.download('averaged_perceptron_tagger')
-    #     nltk.download('universal_tagset')
-
-
     def run(self):
         install.run(self)
-        # self.execute(
-        #     PostInstall.post_install, [], msg="Running post installation tasks"
-        # )
 
 
 setup(

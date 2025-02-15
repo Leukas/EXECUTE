@@ -1,16 +1,12 @@
-# translate_data.py
-
 from sentence_splitter import SentenceSplitter
-from datasets import load_dataset, Dataset
-from functools import partial
+from datasets import Dataset
 import pycountry
 import googletrans
 import asyncio
 import argparse 
 import os
-import sys
 import typing
-from googletrans.models import Detected, Translated
+from googletrans.models import Translated
 from types import MethodType
 
 EXCLUDES = ("en", "ca", "fr")
@@ -24,9 +20,6 @@ GT_LANGS = set(lang2code.keys())
 GT_CODES = set(lang2code.values())
 
 def load_prep_data():
-    # dataset = load_dataset('roneneldan/TinyStories', split='validation')
-    # dataset = load_dataset('text', data_files=f"./data/TinyStoriesV2-GPT4-valid.txt", split='train')
-    # print(dataset)
     with open("./data/TinyStoriesV2-GPT4-valid.txt", 'r') as file:
         text = file.read().split("<|endoftext|>")[1:] # first story is cut off
 
@@ -48,7 +41,6 @@ def load_prep_data():
     split_ds = split_ds.shuffle(seed=0)
     # cut dataset to 5k examples
     split_ds = split_ds.select(range(5000))
-    # print(split_ds[:10])
     return split_ds
 
 async def translate(examples, lang_code, resume):
@@ -65,7 +57,6 @@ async def translate(examples, lang_code, resume):
             if resume and i < temp_file_num_lines:
                 continue
                 
-            # print(lang_code, flush=True)
             translation = await translator.translate(src_text, src='en', dest=lang_code)
             tgt_text['text'].append(translation.text)
             done += 1
@@ -88,7 +79,7 @@ def print_dataset(ds1, ds2, filename):
 def get_code(lang):
     if lang in ["iu", "sat"]:
         return lang
-    if lang in GT_LANGS: # using language name
+    elif lang in GT_LANGS: # using language name
         code = lang2code[lang]
     elif lang in GT_CODES: # using ISO code
         code = lang
@@ -128,7 +119,7 @@ def main():
         # save
         xdataset.save_to_disk(f"./data/translated/{iso3_code}")
 
-
+# override to allow languages like santali
 async def gtranslate(
     self,
     text: typing.Union[str, typing.List[str]],

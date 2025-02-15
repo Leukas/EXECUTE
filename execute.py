@@ -3,9 +3,8 @@
 import torch
 import os
 import argparse
-import evaluate
 import pickle
-from transformers import AutoModelForCausalLM, AutoTokenizer, LlamaModel
+from transformers import AutoModelForCausalLM, AutoTokenizer
 from transformers import BitsAndBytesConfig
 from datasets import load_dataset
 from functools import partial

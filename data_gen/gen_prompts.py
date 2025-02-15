@@ -2,14 +2,11 @@
 import os
 import argparse
 import pickle
-from sacremoses import MosesDetokenizer
 
 from prompts import PROMPTS, EXTRA_PROMPTS
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--lang", type=str, default="eng", help="Language ISO 3 code")
-# parser.add_argument("--examples_file", type=str, default=None, 
-#                     help="File containing 4 words and 4 sentences. The first 2 examples must contain duplicate letters or words.")
 
 def main_extra(args):
     TASKS = EXTRA_PROMPTS.keys()
@@ -33,8 +30,6 @@ def main_extra(args):
     with open(save_path, 'wb') as f:
         pickle.dump(prompts, f)
 
-
-
 def main(args):
     TASKS = PROMPTS.keys()
     save_path = f"./data/tasks/{args.lang}/prompts.pkl"
@@ -43,7 +38,6 @@ def main(args):
     for task in TASKS:
         exs = args.prompt_exs[task]
         exs.append("{}")
-        # print(exs)
         if len(exs) >= 13: # 12 + the 1 "{}"
             exs.append("{}")
         if len(exs) == 18: # 16 + the 2 "{}"

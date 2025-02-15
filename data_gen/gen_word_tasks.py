@@ -26,7 +26,6 @@ def prep_data(dataset):
     splitter = SentenceSplitter(language="en")
 
     split = []
-    # print(dataset)
     for i in range(len(dataset)):
         tokens = splitter.split(dataset[i]['text'])
         split.extend(tokens)
