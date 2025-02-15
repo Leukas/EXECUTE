@@ -1,5 +1,5 @@
 <!-- README.md -->
-# EXECUTE 
+# EXECUTE 🔪
 
 ## EXECUTE: Expandable X(cross)-lingual Extension of CUTE
 
