@@ -8,7 +8,7 @@ The languages we cover and have verified the translations of are:
 Amharic, Arabic, Chinese, English, German, Korean, Japanese, Russian, and Spanish
 
 We also have unverified datasets for:
-Tamazight, Santali, and Xhosa
+Santali, Tamazight, and Xhosa
 
 It is easy to add a new dataset, just follow the steps in [Add a new dataset](#Add-a-new-dataset).
 
