@@ -67,18 +67,18 @@ TASK2SUBSET = {
 WORD_TASKS = TASK2SUBSET['word']
 
 MODELS = {
-    'aya-expanse-8b': "/mounts/data/corp/huggingface/CohereForAI/aya-expanse-8b",
-    'aya-expanse-32b': "/mounts/data/corp/huggingface/CohereForAI/aya-expanse-32b",
-    'qwen-7b': "/mounts/data/corp/huggingface/Qwen/Qwen2.5-7B-Instruct",
-    'qwen-32b': "/mounts/data/corp/huggingface/Qwen/Qwen2.5-32B-Instruct",
-    'llama31-8b': "/mounts/data/corp/huggingface/meta-llama/Llama-3.1-8B-Instruct",
-    'llama31-70b': "/mounts/data/corp/huggingface/meta-llama/Llama-3.1-70B-Instruct",
-    'llama31-405b': "/mounts/data/corp/huggingface/meta-llama/Meta-Llama-3.1-405B-Instruct-bnb-4bit",
-    'llama33-70b': "/mounts/data/corp/huggingface/meta-llama/Llama-3.3-70B-Instruct",
-    'mistral-8b': "/mounts/data/corp/huggingface/mistralai/Ministral-8B-Instruct-2410",
-    'mistral-24b': "/mounts/data/corp/huggingface/mistralai/Mistral-Small-24B-Instruct-2501",
-    'gemma2-9b': "/mounts/data/corp/huggingface/gemma/gemma-2-9b-it",
-    'gemma2-27b': "/mounts/data/corp/huggingface/gemma/gemma-2-27b-it"
+    'aya-expanse-8b': "CohereForAI/aya-expanse-8b",
+    'aya-expanse-32b': "CohereForAI/aya-expanse-32b",
+    'qwen-7b': "Qwen/Qwen2.5-7B-Instruct",
+    'qwen-32b': "Qwen/Qwen2.5-32B-Instruct",
+    'llama31-8b': "meta-llama/Llama-3.1-8B-Instruct",
+    'llama31-70b': "meta-llama/Llama-3.1-70B-Instruct",
+    'llama31-405b': "meta-llama/Meta-Llama-3.1-405B-Instruct-bnb-4bit",
+    'llama33-70b': "meta-llama/Llama-3.3-70B-Instruct",
+    'mistral-8b': "mistralai/Ministral-8B-Instruct-2410",
+    'mistral-24b': "mistralai/Mistral-Small-24B-Instruct-2501",
+    'gemma2-9b': "gemma/gemma-2-9b-it",
+    'gemma2-27b': "gemma/gemma-2-27b-it"
 }
 
 
