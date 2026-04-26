@@ -1,5 +1,5 @@
 <!-- README.md -->
-# EXECUTE ⚔️
+# EXECUTE 🔪
 
 ## EXECUTE: Expandable X(cross)-lingual Extension of CUTE
 
@@ -12,6 +12,8 @@ We also have unverified datasets for:
 Santali, Tamazight, and Xhosa
 
 It is easy to add a new dataset, just follow the steps in [Add a new dataset](#Add-a-new-dataset).
+
+Our corresponding [paper](https://openreview.net/forum?id=m955VLJvcx) has been accepted to Findings of ACL2025! See you in Vienna! 
 
 ## Installation
 
